@@ -1,0 +1,6 @@
+{
+  "name": "MetroCraft: Ultimate 3D City Builder",
+  "description": "Build and manage a living 3D metropolis from an empty natural landscape connected to an external highway, featuring 12 maps, land expansion, roads, zoning, utilities, transit, day/night cycles, weather, and persistent multi-slot saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

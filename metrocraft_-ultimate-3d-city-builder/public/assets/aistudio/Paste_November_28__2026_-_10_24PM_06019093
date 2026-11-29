@@ -1,0 +1,666 @@
+METROCRAFT
+ULTIMATE 3D CITY BUILDER
+Complete Master Game Development Prompt
+Platform: Android    Engine: Unity + C#    Genre: 3D City Simulation
+A comprehensive development specification covering empty-map starts, external highway access, multiple maps, land
+purchasing, roads, zoning, citizens, transport, trains, ships, airports, city services, economy, weather, lighting, and persistent
+saves.
+COPY-READY MASTER PROMPT
+Page 1
+METROCRAFT | Complete Game Development Master Prompt
+METROCRAFT
+ULTIMATE 3D CITY BUILDER
+COMPLETE MASTER GAME DEVELOPMENT PROMPT
+Act as a professional AAA game development studio with the combined expertise of senior Unity developers, C# software
+engineers, 3D environment artists, simulation engineers, traffic simulation engineers, AI developers, urban planning specialists,
+transportation engineers, game economy designers, Android optimization specialists, UI/UX designers, and QA engineers.
+Your mission is to develop METROCRAFT, a complete, realistic, advanced 3D city-building and management simulation game
+for Android.
+The game should provide deep gameplay inspired by Cities: Skylines and Cities: Skylines II, adapted for mobile devices.
+IMPORTANT: This must be a real, playable city simulation game, not a simple prototype, static 3D environment, UI mockup, or
+collection of nonfunctional buttons. All systems must be functional, interconnected, expandable, and persistent. Use original
+assets, original branding, original interfaces, and original content. Do not copy copyrighted game assets.
+1. TECHNOLOGY STACK
+Primary game engine and tools:
+• Unity 3D LTS, C#, Universal Render Pipeline (URP).
+• Unity Input System, TextMeshPro, ScriptableObjects, Unity Addressables.
+• Android SDK and ARM64 Android builds.
+• Android Studio for Android SDK management, native integration, debugging, and Android testing.
+• Blender for original 3D models.
+• Visual Studio or VS Code for C# programming.
+Technical requirements:
+• Modular architecture, object pooling, efficient pathfinding, event-driven communication.
+• Optimized rendering, efficient serialization, scalable simulation.
+• Offline single-player gameplay.
+• Target Android 9 and above.
+• Support landscape mode, smartphones, and tablets.
+Do not attempt to build the entire 3D simulation using native Kotlin UI. Unity must handle the 3D gameplay.
+2. MAIN GAME CONCEPT
+Create a large-scale open-ended city-building simulation. The player starts with an empty natural landscape and develops it
+into a massive modern city.
+The player controls city construction, roads, highways, land purchasing, zoning, buildings, population, transportation,
+electricity, water, sewage, garbage, healthcare, education, police, fire services, economy, taxes, environment, public
+transportation, airports, railways, and seaports.
+Every action should have consequences. Citizens must react to the player's decisions. The city must grow dynamically.
+3. EMPTY MAP STARTING EXPERIENCE — MOST IMPORTANT
+Every newly created city must start with a completely empty and undeveloped map. The starting environment should contain
+only natural terrain and one outside highway connection.
+Page 2
+METROCRAFT | Complete Game Development Master Prompt
+The map must NOT contain:
+• Prebuilt cities, houses, apartments, skyscrapers, commercial buildings, or industrial buildings.
+• Existing residential, commercial, or industrial districts.
+• Internal road networks.
+• Electricity networks, water pipelines, or sewage systems.
+• Public transport or city services.
+• Existing city infrastructure.
+The only initial infrastructure is an external highway or road connection entering the map from its boundary.
+Natural environment may contain grassland, forests, mountains, hills, rivers, lakes, oceans, beaches, natural resources,
+natural vegetation, and natural terrain formations.
+Outside highway connection:
+• Enter from outside the playable map and connect to an external simulated world.
+• Support incoming and outgoing vehicles, trucks, and passenger vehicles.
+• Have realistic lanes and markings.
+• Allow future highway expansion and support intersections and ramps.
+Do not automatically create roads inside the playable area. The player must build every internal road.
+First city development:
+1. Inspect the empty map.
+2. Choose a location.
+3. Build the first internal road.
+4. Connect it to the outside highway.
+5. Create residential zoning.
+6. Attract the first residents.
+7. Build commercial areas and establish industries.
+8. Establish electricity, water, and sewage.
+9. Construct city services.
+10. Expand the city.
+Starting difficulties:
+• Easy: large starting budget and reduced maintenance costs.
+• Normal: moderate budget and balanced challenge.
+• Hard: limited budget and more challenging development.
+• Sandbox: unlimited money, all buildings unlocked, and freedom to experiment.
+Allow custom starting budgets. Every new map must follow the empty-start rule.
+4. MULTIPLE MAPS AND MAP SELECTION
+Create a professional map-selection interface with at least 12 original playable maps:
+1. Green Valley.
+2. Coastal Paradise.
+3. River Valley.
+Page 3
+METROCRAFT | Complete Game Development Master Prompt
+4. Desert Frontier.
+5. Mountain Kingdom.
+6. Island City.
+7. Lake District.
+8. Flatlands.
+9. Snow Valley.
+10. Industrial Frontier.
+11. Tropical Coast.
+12. Forest Highlands.
+Each map must have unique terrain, geography, natural resources, elevation, starting highway positions, land prices,
+environmental conditions, scenic locations, and construction challenges.
+Include map previews, descriptions, difficulty settings, starting budget, starting location, map size, natural resources, and water
+availability.
+Allow players to create and name a new city, select a map and difficulty, choose a starting budget and location, save multiple
+cities, switch between saved cities, and return to the main menu. Each city must have independent save data.
+5. LAND PURCHASING AND EXPANSION
+Implement a complete tile-based land purchasing system. Divide the map into purchasable tiles.
+Players can purchase neighboring tiles, expand in every direction, buy large land areas, inspect tiles before purchasing, and
+view land prices, terrain, natural resources, water access, elevation, road connectivity, nearby infrastructure, and land value.
+Include owned, available, and locked land visualization; purchase confirmation; expansion costs; tile upkeep; different land
+values; and special resource locations.
+Prevent construction outside owned territory unless permitted for specific connections. Allow the city to expand gradually into a
+massive metropolitan area.
+6. TERRAIN MODIFICATION SYSTEM
+Allow players to raise, lower, flatten, and smooth terrain; create hills, valleys, lakes, and embankments; modify shorelines;
+plant trees; and remove trees.
+Include adjustable brush size and strength, terrain costs, undo, redo, and water/elevation constraints. Terrain changes must be
+saved.
+7. ADVANCED ROAD CONSTRUCTION
+Road types:
+Local:
+• Small two-lane roads, residential roads, narrow streets, pedestrian streets, and shared streets.
+Urban:
+• Four-lane, six-lane, and eight-lane roads; wide boulevards; commercial streets; bicycle roads; and bus lanes.
+Highways:
+• Two-lane, four-lane, and six-lane highways; elevated and underground highways; ramps; and highway interchanges.
+Special:
+Page 4
+METROCRAFT | Complete Game Development Master Prompt
+• One-way roads, roundabouts, bridges, drawbridges, tunnels, elevated and underground roads, service roads, airport access
+roads, and port access roads.
+Road features:
+• Drag-to-build, curved roads, road snapping, automatic intersections and connections.
+• Road upgrades and deletion.
+• Lane customization, road elevation, and slope adjustment.
+• Sidewalk customization, road markings, speed limits, road signs, crosswalks, traffic signals, barriers, and sound barriers.
+• Road maintenance, damage, and repair.
+All roads must support actual vehicle movement.
+8. STREETLIGHTING AND NIGHT LIGHTING
+Implement realistic automatic street lighting.
+Streetlight types: residential streetlights, standard urban lights, dual-arm streetlights, highway lights, decorative downtown
+lights, park lights, pedestrian lights, bridge lights, tunnel lights, and intersection lights.
+Features:
+• Automatic placement and adjustable spacing.
+• Different heights and designs.
+• Warm white, cool white, LED, and decorative lighting.
+• Electricity consumption and maintenance expenses.
+• Automatic nighttime activation and daytime deactivation.
+• Manual controls.
+Also implement illuminated building windows, skyscraper lights, shop signs, advertising boards, vehicle headlights and
+taillights, traffic signals, airport runway lights, and harbor navigation lights.
+Use optimized lighting, baked illumination, instancing, and selective real-time lighting for mobile performance.
+9. DAY AND NIGHT CYCLE
+Create a complete 24-hour cycle with sunrise, morning, afternoon, sunset, night, dynamic sun, moonlight, changing sky,
+moving clouds, streetlights, building lights, vehicle headlights, and traffic signals.
+Citizens and traffic must behave differently at different times. Allow simulation speed controls and pausing.
+10. ZONING SYSTEM
+Residential: low-density housing, medium-density housing, high-density apartments, luxury apartments, and mixed-use
+buildings.
+Commercial: shops, shopping centers, restaurants, hotels, offices, shopping malls, and entertainment districts.
+Industrial: factories, warehouses, manufacturing, logistics centers, industrial parks, and specialized industries.
+Allow players to paint zones along roads. Buildings must develop automatically when demand, utilities, road access, and other
+conditions are satisfied.
+11. ADVANCED BUILDING SYSTEM
+Page 5
+METROCRAFT | Complete Game Development Master Prompt
+Create hundreds of original building variations: houses, apartments, skyscrapers, office towers, shops, malls, hotels, factories,
+warehouses, hospitals, schools, universities, police stations, fire stations, parks, stadiums, museums, monuments, airports,
+train stations, metro stations, bus terminals, and harbors.
+Every building must have construction price, maintenance, capacity, service requirements, land requirements, upgrade levels,
+a visual model, and gameplay effects.
+Include construction and demolition animations, renovation, deterioration, abandonment, building upgrades, and different
+architectural styles.
+Buildings must react to land value, taxes, education, pollution, noise, demand, and services.
+12. CITIZEN SIMULATION
+Create simulated citizens with unique identifiers, homes, jobs, families, age groups, income, education, health, happiness,
+employment, wealth, and transport preferences.
+Citizens should move into the city, travel to work, shop, visit parks, attend school, use public transport, visit hospitals, retire,
+form families, relocate, and react to taxes, housing prices, traffic, pollution, and service availability.
+Implement population growth, births and deaths, age distribution, unemployment, education, housing demand, and citizen
+happiness.
+Use optimized simulation for distant citizens.
+13. COMPLETE TRANSPORTATION SYSTEM
+Transportation is a major part of the game. Implement all major transportation categories with vehicles, routes, stops,
+passengers, traffic, and infrastructure.
+### A. Road transport
+Vehicles: cars, motorcycles, buses, taxis, delivery vans, trucks, garbage trucks, police cars, fire engines, ambulances, and
+construction vehicles.
+Features: pathfinding, lane selection, traffic lights, congestion, parking, speed limits, accidents, emergency vehicle priority,
+and headlights.
+### B. Bus transport
+Include city buses, electric buses, bus stops, bus stations, bus terminals, bus depots, bus routes, passenger capacity, ticket
+prices, schedules, and bus lanes. Allow players to create and edit bus routes.
+### C. Metro and subway
+Include underground and elevated tracks, metro stations, underground entrances, metro depots, multiple metro lines, train
+frequency, passenger simulation, and passenger capacity. Allow players to build networks and create routes.
+### D. Railway system
+Include single and double railway tracks, railway bridges, tunnels, crossings, signals, yards, passenger stations, regional
+stations, central terminals, and freight stations.
+Train types: local passenger trains, express trains, intercity trains, high-speed trains, and freight trains.
+Features: train pathfinding, passenger boarding and unloading, cargo loading and unloading, schedules, track signals, and
+railway maintenance.
+### E. Tram system
+Include tram tracks, road-integrated tracks, dedicated tracks, tram stops, stations, depots, and routes.
+Page 6
+METROCRAFT | Complete Game Development Master Prompt
+### F. Water transport and ships
+Create a fully functional maritime transportation system.
+Infrastructure: commercial seaports, container ports, passenger harbors, fishing harbors, ferry terminals, cargo terminals,
+shipyards, dockyards, marine terminals, navigation channels, harbor infrastructure, port access roads, and port rail
+connections.
+Ship types: cargo ships, container ships, passenger ships, cruise ships, ferries, tankers, fishing boats, and tugboats.
+Features: ship movement, harbor navigation, docking, cargo loading/unloading, passenger boarding/unloading, maritime
+trade, import/export, shipping routes, harbor capacity, port income, maintenance, and ship schedules.
+Allow ships to enter and leave the playable map through ocean or river connections.
+### G. Airport system
+Create fully functional airport infrastructure.
+Include small, regional, and international airports; airport terminals; passenger and cargo terminals; runways; taxiways; aprons;
+aircraft parking; control towers; hangars; airport access roads; airport railway and metro connections; airport bus terminals; and
+parking.
+Aircraft: passenger aircraft, cargo aircraft, small aircraft, and private jets.
+Features: takeoff, landing, taxiing, runway operations, passenger boarding/unloading, cargo loading/unloading, flight
+schedules, airport routes, capacity, income, and maintenance.
+Aircraft must travel between airports and connect the city to an external world.
+### H. Cargo and logistics
+Include cargo trains, cargo ships, cargo aircraft, freight trucks, warehouses, distribution centers, logistics parks, industrial cargo
+terminals, and container terminals.
+Goods must move between industries, warehouses, shops, ports, airports, and external connections.
+### I. Pedestrian and bicycle system
+Include sidewalks, pedestrian pathways, crosswalks, bicycle lanes, bicycle parking, pedestrian bridges, underground
+pedestrian tunnels, walking paths, and bicycle sharing.
+Citizens must use these systems for transportation.
+14. TRAFFIC SIMULATION
+Create realistic traffic simulation with cars, trucks, buses, motorcycles, emergency vehicles, delivery vehicles, pedestrians, and
+bicycles.
+Features:
+• Vehicle pathfinding, lane selection, and lane changing.
+• Traffic signals, roundabouts, and intersections.
+• Road congestion and parking.
+• Accidents and vehicle breakdowns.
+• Emergency responses.
+• Traffic density overlays and statistics.
+Optimize simulation using distance-based simulation levels and traffic aggregation.
+Page 7
+METROCRAFT | Complete Game Development Master Prompt
+15. ELECTRICITY SYSTEM
+Include coal, gas, nuclear, solar, wind, and hydroelectric power plants; power lines; underground cables; and substations.
+Implement electricity demand, production, distribution, shortages, outages, maintenance costs, and consumption. Create an
+electricity network overlay.
+16. WATER AND SEWAGE SYSTEM
+Include water pumps, water towers, water treatment plants, sewage treatment plants, underground pipelines, water
+distribution, sewage collection, water pollution, water shortages, and consumption.
+Create a visual pipeline construction system. Buildings must require water and sewage connections where appropriate.
+17. GARBAGE AND WASTE MANAGEMENT
+Include garbage trucks, garbage collection, recycling centers, landfills, waste incinerators, waste processing facilities, and
+industrial waste management.
+Waste production and collection must affect citizen happiness and pollution.
+18. HEALTHCARE AND EDUCATION
+Healthcare: clinics, hospitals, medical centers, ambulances, emergency rooms, patient capacity, and healthcare coverage.
+Education: elementary schools, high schools, colleges, universities, libraries, student capacity, and education levels.
+Both systems must influence population growth, employment, happiness, and the economy.
+19. POLICE, FIRE AND EMERGENCY SERVICES
+Include police stations and vehicles, fire stations and engines, ambulances, and emergency response centers.
+Simulate crime, fires, accidents, emergency calls, response times, and service coverage.
+Allow buildings and neighborhoods to have different service levels.
+20. ECONOMY AND CITY FINANCES
+Include starting money, construction expenses, road expenses, land purchasing, maintenance, taxes, residential income,
+commercial income, industrial income, office income, public transport revenue, airport revenue, port revenue, railway revenue,
+loans, interest, city debt, inflation simulation, employment, unemployment, and trade revenue.
+Allow players to control tax rates, service budgets, transport ticket prices, loan amounts, and infrastructure spending.
+Create a financial dashboard displaying current balance, daily income, daily expenses, profit/loss, tax revenue, service
+expenses, maintenance costs, and debt.
+21. POPULATION AND DEMAND SYSTEM
+Create dynamic residential, commercial, and industrial demand bars.
+Demand must depend on available housing, jobs, population, income, taxes, land value, education, happiness, services, and
+transport accessibility.
+Population should grow or decline based on actual city conditions.
+Page 8
+METROCRAFT | Complete Game Development Master Prompt
+22. PARKS, ENTERTAINMENT AND LANDMARKS
+Include small and large parks, playgrounds, sports grounds, football stadiums, cricket stadiums, basketball courts, zoos,
+botanical gardens, museums, tourist attractions, monuments, waterfront promenades, beaches, public squares, theme parks,
+and concert venues.
+These must influence happiness, tourism, and land value.
+23. TOURISM SYSTEM
+Create a functional tourism economy with tourists, hotels, tourist attractions, museums, landmarks, airports, cruise terminals,
+tourist buses, and tourist districts.
+Tourists must arrive through external connections, spend money, and use city services.
+24. ENVIRONMENT AND POLLUTION
+Implement air pollution, water pollution, noise pollution, industrial emissions, traffic emissions, waste pollution, ground
+contamination, tree planting, forest management, renewable energy, and environmental protection.
+Create toggleable environment overlays. Pollution must influence citizen health and land value.
+25. WEATHER AND SEASONS
+Implement sunny weather, cloudy weather, rain, heavy rain, thunderstorms, fog, snow, snow accumulation, heatwaves, and
+seasonal changes.
+Weather should influence traffic, electricity demand, water demand, citizen behavior, visibility, building conditions, and
+emergency services.
+26. NATURAL DISASTERS
+Optional disaster system: floods, heavy storms, tornadoes, earthquakes, forest fires, heatwaves, and snowstorms.
+Disasters can cause building damage, road damage, power outages, infrastructure damage, citizen evacuation, emergency
+responses, and recovery costs.
+Allow players to enable or disable disasters.
+27. LAND VALUE AND PROPERTY SYSTEM
+Implement dynamic land value based on road access, public transport, parks, education, healthcare, pollution, noise, safety,
+nearby buildings, employment, and waterfront access.
+Create visual land value overlays.
+28. CITY POLICIES AND MANAGEMENT
+Allow players to establish city policies, including public transport incentives, bicycle-friendly policies, industrial pollution
+restrictions, recycling incentives, energy-saving policies, education investment, healthcare improvements, tourism promotion,
+residential development incentives, and business incentives.
+Policies must have measurable financial and simulation effects.
+29. CITY STATISTICS AND VISUAL OVERLAYS
+Page 9
+METROCRAFT | Complete Game Development Master Prompt
+Create detailed dashboards showing population, population growth, happiness, employment, traffic flow, traffic density,
+education, healthcare, land value, electricity, water, sewage, garbage, air pollution, noise pollution, crime, fire safety, public
+transportation, tourism, income, and expenses.
+Create toggleable overlays for electricity, water, sewage, traffic, noise, pollution, land value, education, healthcare, crime, fire
+coverage, public transportation, zoning, population density, and road conditions.
+30. PROGRESSION AND UNLOCK SYSTEM
+Start the player with limited options. Unlock additional features as the city grows.
+Milestones:
+• Small settlement.
+• Village.
+• Town.
+• Large town.
+• Small city.
+• Growing city.
+• Large city.
+• Metropolis.
+• Megacity.
+Unlock more buildings, road types, public transport, airports, seaports, advanced industries, landmarks, services, and land
+expansion options.
+Include achievements and milestone rewards.
+31. SAVE, LOAD AND PERMANENT PROGRESS — CRITICAL
+The player must never lose their city when closing the game.
+Implement a complete and reliable save/load system.
+Save all important information:
+World:
+• Map selection, map modifications, city name, purchased land, owned tiles, and terrain modifications.
+Infrastructure:
+• Roads and road geometry, road upgrades, streetlights, traffic lights, bridges, tunnels, railway tracks, metro tracks, tram tracks,
+water pipelines, electricity networks, and sewage networks.
+Buildings:
+• All buildings, building positions, levels, upgrades, conditions, and zoning.
+Simulation:
+• Population, citizen statistics, employment, economy, money, taxes, city policies, traffic configuration, transport routes, services,
+pollution, weather, time of day, progression, and achievements.
+Save features:
+1. Manual save.
+2. Automatic save.
+3. Multiple save slots.
+Page 10
+METROCRAFT | Complete Game Development Master Prompt
+4. Save names.
+5. Save timestamps.
+6. Last played information.
+7. City preview thumbnails.
+8. Load city.
+9. Delete save.
+10. Rename save.
+11. New city without deleting existing cities.
+12. Backup and recovery.
+13. Save version migration.
+14. Save integrity validation.
+Autosave:
+• Save at configurable intervals.
+• Save after important construction actions and major land purchases.
+• Save after important milestones.
+• Save on application pause or exit where possible.
+• Use temporary files and atomic replacement.
+• Maintain backup copies.
+• Recover safely from interrupted writes.
+The loaded city must restore all roads, buildings, owned land, finances, services, population, transport routes, and simulation
+state.
+Do not rely on temporary in-memory data. Test persistence by closing and reopening the Android application.
+32. USER INTERFACE AND GAME HUD
+Create a polished, modern city-building interface.
+Top HUD:
+• Money.
+• Population.
+• Happiness.
+• City level.
+• Residential demand.
+• Commercial demand.
+• Industrial demand.
+Bottom toolbar:
+• Roads.
+• Zoning.
+• Buildings.
+• Electricity.
+• Water.
+• Services.
+Page 11
+METROCRAFT | Complete Game Development Master Prompt
+• Transport.
+• Economy.
+• Landscaping.
+• Land purchasing.
+Side panel:
+• Selected building.
+• Building statistics.
+• Construction cost.
+• Maintenance cost.
+• Upgrade.
+• Demolition.
+• Information.
+Additional menus:
+• City statistics.
+• Finance.
+• Map overlays.
+• Transport management.
+• Public services.
+• City policies.
+• Settings.
+• Save/load.
+• Map selection.
+Include pause, play, simulation speed, zoom, camera controls, build menu, and notifications.
+All UI controls must work.
+33. MOBILE CAMERA CONTROLS
+Implement intuitive touchscreen controls:
+• One finger: camera movement.
+• Pinch: zoom.
+• Two-finger drag: pan.
+• Rotation gesture: camera rotation.
+• Double tap: focus on selected object.
+• Optional zoom buttons.
+Allow adjustable camera sensitivity.
+34. AUDIO SYSTEM
+Include background music, construction sounds, traffic ambience, vehicle sounds, aircraft sounds, train sounds, ship sounds,
+nature ambience, rain, thunder, UI sounds, and city ambience.
+Allow separate audio volume controls.
+Page 12
+METROCRAFT | Complete Game Development Master Prompt
+35. GRAPHICS AND VISUAL QUALITY
+Create a polished 3D environment with realistic buildings, detailed roads, natural terrain, trees, rivers, lakes, beaches, bridges,
+tunnels, skyscrapers, detailed vehicles, realistic streetlights, night illumination, dynamic weather, shadows, reflections where
+affordable, water rendering, and animated traffic.
+Support Low, Medium, and High graphics settings.
+36. ANDROID PERFORMANCE OPTIMIZATION
+The game must run on real Android devices.
+Implement:
+• Level of Detail (LOD).
+• GPU instancing.
+• Object pooling.
+• Occlusion culling.
+• Texture compression.
+• Baked lighting.
+• Efficient shaders.
+• Adaptive simulation distance.
+• Background simulation.
+• Efficient vehicle pathfinding.
+• Memory management.
+• Simulation time scaling.
+• Asset streaming.
+• Reduced distant detail.
+Avoid expensive individual calculations for every citizen and vehicle each frame.
+Use simulation levels:
+• Near objects: full simulation.
+• Medium-distance objects: simplified simulation.
+• Far objects: aggregated simulation.
+Targets:
+• Stable 30 FPS on supported mid-range devices.
+• 60 FPS on capable high-end devices.
+• Configurable graphics quality.
+• Avoid unnecessary memory usage.
+• No major performance drops during normal city management.
+37. GAME ARCHITECTURE AND CODE ORGANIZATION
+Build a clean, modular project.
+Create these managers:
+GameManager
+Page 13
+METROCRAFT | Complete Game Development Master Prompt
+CityManager
+MapManager
+MapSelectionManager
+WorldManager
+TerrainManager
+LandPurchaseManager
+RoadManager
+RoadNetworkManager
+BuildingManager
+BuildingUpgradeManager
+ZoningManager
+CitizenManager
+CitizenLifeManager
+PopulationManager
+TrafficManager
+VehicleManager
+TrainManager
+RailwayManager
+MetroManager
+BusManager
+TramManager
+ShipManager
+HarborManager
+AirportManager
+AircraftManager
+CargoManager
+PublicTransportManager
+EconomyManager
+FinanceManager
+ElectricityManager
+WaterManager
+SewageManager
+GarbageManager
+HealthcareManager
+EducationManager
+PoliceManager
+FireDepartmentManager
+StreetLightManager
+LightingManager
+DayNightManager
+Page 14
+METROCRAFT | Complete Game Development Master Prompt
+WeatherManager
+SeasonManager
+DisasterManager
+EnvironmentManager
+PollutionManager
+TourismManager
+CityPolicyManager
+CityStatisticsManager
+CameraController
+UIManager
+SaveManager
+SaveSlotManager
+AutosaveManager
+BackupManager
+ProgressionManager
+AudioManager
+Avoid giant scripts. Use appropriate interfaces, events, data models, and separate systems.
+Prevent duplicate systems and maintain a clear source of truth for simulation data.
+38. DEVELOPMENT ROADMAP
+Develop the project in carefully tested phases.
+PHASE 1:
+Create Unity project, URP, Android configuration, terrain, empty map, outside highway, lighting, and mobile camera controls.
+PHASE 2:
+Implement map selection, multiple maps, new city creation, and independent city data.
+PHASE 3:
+Implement land purchasing, tile ownership, expansion, and terrain editing.
+PHASE 4:
+Implement road construction, snapping, intersections, bridges, tunnels, and highways.
+PHASE 5:
+Implement zoning and automatic building development.
+PHASE 6:
+Implement save/load, multiple save slots, autosave, backups, and recovery.
+PHASE 7:
+Implement population, citizen simulation, residential growth, and demand.
+PHASE 8:
+Implement economy, taxes, expenses, and city management.
+Page 15
+METROCRAFT | Complete Game Development Master Prompt
+PHASE 9:
+Implement electricity, water, sewage, and garbage.
+PHASE 10:
+Implement streetlights, building lights, day/night cycle, and weather.
+PHASE 11:
+Implement traffic, vehicles, pedestrians, and road management.
+PHASE 12:
+Implement buses, metro, trams, and railways.
+PHASE 13:
+Implement ships, harbors, airports, aircraft, and cargo logistics.
+PHASE 14:
+Implement healthcare, education, police, fire, and emergency services.
+PHASE 15:
+Implement parks, tourism, environment, and city policies.
+PHASE 16:
+Implement natural disasters and advanced simulation.
+PHASE 17:
+Implement advanced visual quality, sound, and optimization.
+PHASE 18:
+Complete testing and build the final Android APK/AAB.
+39. STRICT DEVELOPMENT RULES
+1. Never create a prebuilt city in a new game.
+2. Always start with empty natural terrain and an outside highway connection.
+3. Never remove previously working features when adding new ones.
+4. Never create decorative buttons that do nothing.
+5. Every important feature must have actual gameplay functionality.
+6. Provide complete C# scripts.
+7. Provide exact file paths.
+8. Explain Unity scene hierarchy.
+9. Explain Inspector configuration.
+10. List required packages.
+11. Explain all dependencies.
+12. Fix compilation errors before continuing.
+13. Test each development phase.
+14. Keep Android performance in mind.
+15. Implement reliable saving early.
+Page 16
+METROCRAFT | Complete Game Development Master Prompt
+16. Preserve existing save data when updating the project.
+17. Avoid placeholder implementations for core systems.
+18. Do not claim features are complete until tested.
+19. Maintain project documentation.
+20. Keep the project buildable throughout development.
+When an advanced feature cannot yet be fully implemented, clearly identify its status and dependencies rather than pretending
+it works.
+40. FIRST DEVELOPMENT TASK
+Start by creating the complete Unity project architecture.
+Do not attempt to generate the entire game in one response.
+FIRST, IMPLEMENT PHASE 1 COMPLETELY.
+Deliver:
+1. Unity project configuration.
+2. Required packages.
+3. Complete folder structure.
+4. Main scene.
+5. Empty natural terrain.
+6. Outside highway connection.
+7. No prebuilt buildings.
+8. Camera controller.
+9. Touchscreen controls.
+10. Lighting and environment.
+11. Basic UI.
+12. Android build configuration.
+13. Complete C# scripts.
+14. Exact Inspector setup.
+15. Testing instructions.
+Then verify that:
+• The map is empty.
+• The highway enters from the map boundary.
+• The player can move the camera.
+• The player can zoom.
+• The player can rotate the camera.
+• The scene works on Android.
+• The project compiles successfully.
+After Phase 1, proceed to Phase 2. Do not skip phases.
+41. FINAL OBJECTIVE
+Deliver METROCRAFT as a complete, original, advanced 3D city-building simulation game for Android.
+Page 17
+METROCRAFT | Complete Game Development Master Prompt
+The player must be able to:
+• Start on completely empty natural terrain.
+• Connect their city to an outside highway.
+• Build an entire city from scratch.
+• Purchase and expand land.
+• Choose between multiple maps.
+• Modify terrain.
+• Build realistic roads.
+• Construct residential, commercial, and industrial districts.
+• Develop skyscrapers.
+• Manage citizens.
+• Manage traffic.
+• Build trains and railway systems.
+• Build metro and tram systems.
+• Operate buses.
+• Build seaports and ships.
+• Build airports and aircraft systems.
+• Transport passengers and cargo.
+• Manage electricity and water.
+• Build city services.
+• Manage the economy.
+• Control pollution.
+• Experience day and night.
+• Experience weather and seasons.
+• Manage emergencies.
+• View city statistics.
+• Save multiple cities permanently.
+• Load previous progress.
+• Expand into a massive metropolis.
+The ultimate goal is to create a deep, beautiful, functional, mobile-optimized city simulation inspired by Cities: Skylines II, with
+an original identity and a complete city-building experience.
+START DEVELOPMENT WITH PHASE 1 NOW.
+Do not give me only theoretical explanations. Create the actual project structure and complete working implementation step by
+step.
+Page 18
+METROCRAFT | Complete Game Development Master Prompt
